@@ -1,0 +1,5 @@
+product_group,cve_count,cvss_scores,critical,high,medium,low,critical_high_pct_of_scored,median_listing_delay_days,q1_listing_delay_days,q3_listing_delay_days,iqr_listing_delay_days
+Cloud access/delivery,22,22,9,10,3,0,86.4,15.5,0.25,767.0,766.75
+Cloud application/data service,7,7,5,2,0,0,100.0,146.0,55.5,422.0,366.5
+Cloud management,16,16,10,3,3,0,81.2,135.0,58.25,352.75,294.5
+Virtualization,13,13,4,7,1,1,84.6,286.0,10.0,477.0,467.0

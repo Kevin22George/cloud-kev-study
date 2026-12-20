@@ -1,0 +1,16 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+report/
+
+# Local credentials and environment settings
+.env
+.env.*
+!.env.example
+
+# OS and office temporary files
+.DS_Store
+.~lock.*#
